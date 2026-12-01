@@ -1,0 +1,25 @@
+{
+  "description": "How to learn data engineering in 2027: a free, staged roadmap from SQL and Python to data modeling, dbt, Airflow, Spark, Kafka streaming, cloud warehouses and data quality, with courses, books, datasets and 20 portfolio projects.",
+  "topics": [
+    "data-engineering",
+    "learn-data-engineering",
+    "data-engineering-roadmap",
+    "data-engineer",
+    "sql",
+    "python",
+    "dbt",
+    "apache-airflow",
+    "apache-spark",
+    "kafka",
+    "data-warehouse",
+    "etl",
+    "roadmap",
+    "free-resources",
+    "data-science",
+    "mlops",
+    "workflow",
+    "orchestration",
+    "pipeline"
+  ],
+  "pages": true
+}
